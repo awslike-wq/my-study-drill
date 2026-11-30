@@ -1,0 +1,12 @@
+# Secrets & environment variables
+.env
+.env.*
+.dev.vars
+
+# Cloudflare Wrangler & Node
+.wrangler/
+node_modules/
+
+# OS & Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "u1-01",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "HTML",
+    "meaning": "웹 페이지의 뼈대와 구조를 정의하는 마크업 언어",
+    "example": "웹 문서의 제목, 버튼, 입력창 같은 뼈대를 만들 때는 [HTML] 태그를 사용한다.",
+    "note": "프로그래밍 언어가 아니라 문서의 구조와 의미를 표시하는 뼈대 역할",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-02",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "CSS",
+    "meaning": "웹 페이지의 색상, 글꼴, 레이아웃을 꾸미는 스타일 시트",
+    "example": "다크모드 배경색과 모바일 버튼 크기를 지정할 때는 [CSS] 파일을 수정한다.",
+    "note": "HTML 뼈대에 디자인과 반응형 배치를 입히는 디자인 시트",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-03",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "Vanilla JS",
+    "meaning": "외부 프레임워크 없이 순수 자바스크립트만 사용하는 방식",
+    "example": "React나 빌드 도구 없이 브라우저에서 바로 실행되도록 순수 [Vanilla JS]로 앱을 작성했다.",
+    "note": "무거운 설치 과정 없이 모든 브라우저에서 즉시 돌아가는 가벼운 개발 방식",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-04",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "Relative Path",
+    "meaning": "현재 파일 위치를 기준으로 대상 파일 경로를 지정하는 방식",
+    "example": "GitHub Pages 하위 경로에서도 스타일이 깨지지 않도록 ./style.css처럼 [Relative Path]를 쓴다.",
+    "note": "도메인 뒤 하위 폴더에 배포될 때도 파일 연결이 끊어지지 않게 하는 핵심 규칙",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-05",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "LocalStorage",
+    "meaning": "브라우저 내부에 데이터를 영구 보관하는 간단한 저장소",
+    "example": "오프라인 상태에서도 학습 진도가 날아가지 않도록 브라우저의 [LocalStorage]에 임시 저장한다.",
+    "note": "새로고침하거나 창을 닫아도 기기 안에 데이터가 유지되는 브라우저 간이 금고",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-06",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "DOM",
+    "meaning": "자바스크립트가 HTML 요소를 조작할 수 있게 객체로 표현한 구조",
+    "example": "자바스크립트로 화면의 단원 칩 버튼을 동적으로 생성하려면 브라우저의 [DOM] 요소를 조작해야 한다.",
+    "note": "정적인 HTML 문서를 JS가 실시간으로 읽고 바꿀 수 있게 연결해 주는 다리",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-07",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "Responsive Web",
+    "meaning": "PC와 모바일 화면 크기에 맞춰 레이아웃이 자동 조절되는 웹",
+    "example": "데스크톱과 스마트폰 화면 양쪽에서 글자와 버튼이 깨지지 않도록 [Responsive Web]으로 설계했다.",
+    "note": "앱을 따로 만들지 않고 웹사이트 하나로 폰과 PC를 동시에 지원하는 설계",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u1-08",
+    "unit": "1단원 · 웹 & 프론트엔드 기초",
+    "term": "JSON",
+    "meaning": "사람과 기계가 모두 읽기 쉬운 키-값 쌍 형태의 표준 데이터 형식",
+    "example": "초기 학습 데이터 32개를 구조화해 저장하고 불러오기 위해 가벼운 [JSON] 형식을 사용한다.",
+    "note": "웹앱과 API 서버가 데이터를 주고받을 때 가장 널리 쓰는 공용 언어",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-01",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Repository",
+    "meaning": "프로젝트의 모든 코드와 변경 이력이 저장되는 원격·로컬 보관소",
+    "example": "작성한 웹앱 코드를 온라인에 보관하고 배포하기 위해 GitHub에 새 [Repository]를 만들었다.",
+    "note": "단순 파일 폴더가 아니라 수정 역사와 버전이 함께 기록되는 프로젝트 저장소",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-02",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Commit",
+    "meaning": "작업한 코드의 현재 상태를 로컬 이력에 하나의 스냅샷으로 기록하는 작업",
+    "example": "기능 구현을 마칠 때마다 변경된 파일 상태를 내 PC 이력에 중간 저장하기 위해 [Commit]을 실행한다.",
+    "note": "실수했을 때 언제든 되돌아갈 수 있도록 내 컴퓨터에 남기는 중간 세이브",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-03",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Push",
+    "meaning": "로컬 저장소에 기록한 커밋을 GitHub 같은 원격 서버로 업로드하는 명령",
+    "example": "로컬에 저장된 최신 커밋을 GitHub 원격 저장소에 반영하려면 [Push] 명령어를 실행해야 한다.",
+    "note": "내 PC에만 있던 세이브 파일을 클라우드 저장소로 밀어 올리는 동기화 작업",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-04",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": ".gitignore",
+    "meaning": "비밀값 파일이나 임시 폴더가 Git에 올라가지 않도록 제외 목록을 적은 파일",
+    "example": "비밀 설정 파일이 실수로 GitHub에 올라가지 않도록 첫 커밋 전에 [.gitignore] 파일을 먼저 만든다.",
+    "note": "API 키나 시스템 임시 파일 유출을 원천 차단하는 Git 전용 출입 금지 명단",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-05",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Static Hosting",
+    "meaning": "별도 서버 연산 없이 HTML·CSS·JS 파일을 그대로 전달해 주는 호스팅",
+    "example": "백엔드 서버를 따로 빌리지 않고 HTML과 JS 파일만으로 웹사이트를 운영하는 방식을 [Static Hosting]이라 한다.",
+    "note": "트래픽이 늘어도 서버 비용이 거의 들지 않는 가장 경제적인 웹 배포 방식",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-06",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "GitHub Pages",
+    "meaning": "GitHub 저장소의 정적 웹 파일을 무료로 웹사이트로 배포해 주는 기능",
+    "example": "공개 저장소의 정적 웹앱을 운영비 0원으로 인터넷에 즉시 배포하기 위해 [GitHub Pages]를 활성화했다.",
+    "note": "저장소 설정에서 브랜치만 지정하면 무료 HTTPS 주소까지 자동으로 만들어 주는 서비스",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-07",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Branch",
+    "meaning": "기존 코드에 영향을 주지 않고 독립적으로 작업하기 위해 나눈 개발 가지",
+    "example": "배포 중인 main 코드에 영향을 주지 않고 새 기능을 실험하기 위해 별도의 [Branch]를 만들었다.",
+    "note": "원본을 안전하게 보존한 채 새 기능을 마음껏 시험해 볼 수 있는 평행 작업 공간",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u2-08",
+    "unit": "2단원 · Git & 배포 파이프라인",
+    "term": "Merge",
+    "meaning": "분리된 브랜치에서 작업한 변경 사항을 기준 브랜치로 하나로 합치는 과정",
+    "example": "기능 테스트가 끝난 작업 브랜치의 코드를 다시 기본 main 브랜치로 합칠 때는 [Merge]를 수행한다.",
+    "note": "검증이 끝난 실험용 브랜치의 결과물을 정식 배포 본선에 통합하는 절차",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-01",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "Headless CMS",
+    "meaning": "화면 디자인 없이 데이터 관리와 API 제공만 전담하는 백엔드 콘텐츠 시스템",
+    "example": "별도 관리자 화면을 개발하지 않고 노션 표를 데이터 저장소로 활용하는 구조를 [Headless CMS]라 한다.",
+    "note": "데이터 입력은 익숙한 노션에서 하고 화면 출력만 내 웹앱이 맡는 실속형 아키텍처",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-02",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "API",
+    "meaning": "서로 다른 소프트웨어끼리 정해진 규칙으로 데이터를 주고받는 연결 통로",
+    "example": "웹앱과 노션 데이터베이스가 서로 데이터를 주고받기 위해 노션 공식 [API]를 호출한다.",
+    "note": "프로그램끼리 정해진 양식으로 요청하고 응답받는 약속된 창구",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-03",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "Endpoint",
+    "meaning": "API 서버에서 특정 기능이나 데이터를 요청하기 위해 접속하는 고유 URL 주소",
+    "example": "Worker 서버에서 학습 목록을 조회하기 위해 프론트엔드가 요청을 보내는 /items 주소를 [Endpoint]라 한다.",
+    "note": "API 창구 안에서도 조회용·수정용처럼 역할별로 나뉜 세부 도착 주소",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-04",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "JSON Payload",
+    "meaning": "API 요청이나 응답 본문에 실어 보내는 실제 JSON 데이터 덩어리",
+    "example": "노션에 새 학습 항목을 등록할 때 7개 속성 데이터를 담아 전송하는 본문을 [JSON Payload]라 한다.",
+    "note": "택배 상자(HTTP 요청) 안에 실제로 담겨 오가는 핵심 데이터 알맹이",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-05",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "Integration Token",
+    "meaning": "외부 프로그램이 내 노션 페이지에 접근할 수 있도록 발급하는 인증 열쇠",
+    "example": "외부 코드가 내 노션 데이터베이스에 접근할 수 있도록 권한을 증명하는 비밀 열쇠가 [Integration Token]이다.",
+    "note": "유출되면 타인이 내 노션 데이터를 읽거나 고칠 수 있으므로 반드시 숨겨야 하는 열쇠",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-06",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "Schema",
+    "meaning": "데이터베이스의 열 이름과 데이터 타입 등 전체 구조와 규칙을 정의한 설계도",
+    "example": "노션 표의 열 이름과 데이터 타입이 코드와 정확히 일치하도록 맞춘 데이터 구조를 [Schema]라 한다.",
+    "note": "표의 열 이름이나 속성 타입이 한 글자라도 어긋나면 API 통신이 실패하는 기준표",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-07",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "GET",
+    "meaning": "서버에 저장된 데이터를 수정하지 않고 조회하여 읽어올 때 사용하는 HTTP 메서드",
+    "example": "노션 데이터베이스에서 전체 문제 목록을 변경 없이 읽어올 때는 HTTP [GET] 요청을 사용한다.",
+    "note": "데이터를 조회만 할 때 쓰는 가장 기본적인 읽기 전용 요청 방식",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u3-08",
+    "unit": "3단원 · Notion CMS & API",
+    "term": "PATCH",
+    "meaning": "서버 데이터의 전체가 아닌 특정 속성 일부만 부분 수정할 때 사용하는 HTTP 메서드",
+    "example": "문제를 맞혔을 때 전체 행이 아니라 숙련도 칸 하나만 부분 갱신하기 위해 HTTP [PATCH] 요청을 보낸다.",
+    "note": "행 전체를 덮어쓰지 않고 바뀐 칸 하나만 콕 집어 수정하는 효율적인 쓰기 방식",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-01",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Proxy Worker",
+    "meaning": "브라우저와 노션 사이에서 비밀 키를 숨긴 채 요청을 대신 중계하는 서버 코드",
+    "example": "브라우저에 노션 토큰을 노출하지 않고 중간에서 요청을 안전하게 대리 전달하는 역할을 [Proxy Worker]가 맡는다.",
+    "note": "공개된 프론트엔드 대신 비밀 열쇠를 쥐고 노션과 통신하는 안전한 중간 대리인",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-02",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Environment Variable",
+    "meaning": "코드 바깥의 실행 환경에 분리해 저장하는 설정값 및 비밀 키 변수",
+    "example": "코드 안에 토큰을 직접 적지 않고 실행 시점에 외부에서 주입하기 위해 [Environment Variable]을 사용한다.",
+    "note": "코드를 공개해도 설정과 비밀값은 서버 환경에만 남도록 분리하는 표준 방식",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-03",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "CORS",
+    "meaning": "허용된 웹 도메인에서만 내 API 서버 자원에 접근하도록 제한하는 브라우저 보안 규칙",
+    "example": "내가 만든 GitHub Pages 도메인에서만 Worker API를 호출할 수 있도록 제한하는 보안 정책이 [CORS]다.",
+    "note": "다른 악성 웹사이트가 내 Worker 주소를 몰래 호출하지 못하게 막는 1차 출입 통제",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-04",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Origin",
+    "meaning": "프로토콜, 도메인, 포트로 구성된 웹 요청의 출처 주소(경로 제외)",
+    "example": "CORS 허용 목록에는 세부 경로를 뺀 https://아이디.github.io 형태의 [Origin]만 등록해야 한다.",
+    "note": "세부 페이지 경로(/my-study-drill)까지 포함하면 브라우저 검증에서 불일치로 차단됨",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-05",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Secret",
+    "meaning": "외부에 절대 노출되지 않도록 서버 금고에 암호화해 보관하는 API 토큰 등의 비밀값",
+    "example": "Cloudflare 서버 금고에 암호화해 저장하고 코드에는 절대 남기지 않는 민감한 키 값을 [Secret]이라 한다.",
+    "note": "일반 환경변수와 달리 한 번 등록하면 관리자 화면에서도 다시 읽을 수 없는 암호화 금고",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-06",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Hardcoding",
+    "meaning": "변경될 설정값이나 API 키를 소스 코드 내부에 문자열로 직접 박아 넣는 위험한 방식",
+    "example": "API 토큰을 자바스크립트 파일 안에 문자열로 직접 적어 공개 저장소에 올리는 실수를 [Hardcoding]이라 한다.",
+    "note": "공개 GitHub 저장소에서는 올린 지 몇 초 만에 자동화 봇에 의해 키가 탈취되는 주원인",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-07",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Fallback",
+    "meaning": "주 서버나 네트워크에 장애가 발생했을 때 앱이 멈추지 않도록 대체 경로로 전환하는 안전장치",
+    "example": "Worker 서버가 일시적으로 응답하지 않을 때 로컬 seed.json 데이터로 자동 전환하는 기능을 [Fallback]이라 한다.",
+    "note": "외부 통신이 끊겨도 학습 화면이 하얗게 멈추지 않고 계속 작동하게 만드는 비상 우회로",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  },
+  {
+    "id": "u4-08",
+    "unit": "4단원 · 보안 & Cloudflare Worker",
+    "term": "Rate Limit",
+    "meaning": "서버 과부하를 막기 위해 일정 시간 동안 허용하는 API 호출 횟수를 제한하는 정책",
+    "example": "노션 API에 짧은 시간 동안 너무 많은 요청을 보내 차단당하는 [Rate Limit]을 피하려면 호출 간격을 두어야 한다.",
+    "note": "노션은 초당 평균 3회 내외의 요청 제한이 있어 짧은 시간 대량 호출 시 일시 차단됨",
+    "mastery": "",
+    "source": "기본 스타터 킷"
+  }
+]

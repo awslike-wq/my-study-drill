@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>my-study-drill · 매일 5분 핵심 복습</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <h1>my-study-drill</h1>
+          <span id="data-source-badge" class="badge" aria-live="polite">로컬 모드</span>
+        </div>
+        <div class="mode-switch" role="tablist" aria-label="학습 모드 선택">
+          <button type="button" id="mode-cloze" class="mode-btn is-active" role="tab" aria-selected="true">
+            빈칸 퀴즈
+          </button>
+          <button type="button" id="mode-flashcard" class="mode-btn" role="tab" aria-selected="false">
+            플래시카드
+          </button>
+        </div>
+      </div>
+
+      <nav id="unit-chips" class="unit-chips" aria-label="단원 필터"></nav>
+
+      <section class="unit-progress" aria-label="현재 단원 전체 진척도">
+        <div class="progress-meta">
+          <span class="progress-label">현재 단원 전체 진척도</span>
+          <span id="unit-progress-text" class="progress-value">0 / 0 숙달 · 0%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="unit-progress-bar-wrap">
+          <div id="unit-progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </section>
+    </header>
+
+    <main class="main-stage">
+      <div id="status-banner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+      <article id="study-card" class="study-card" aria-live="polite">
+        <div class="card-top">
+          <div class="card-meta-left">
+            <span id="card-unit" class="card-unit">-</span>
+            <span id="card-counter" class="card-counter">0 / 0</span>
+          </div>
+          <div class="card-mastery" title="이 단어 개별 숙련도 (최대 5)">
+            <span class="mastery-label">개별 숙련도</span>
+            <span id="item-mastery-text" class="mastery-score">0/5</span>
+            <div id="item-mastery-dots" class="mastery-dots" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <!-- Cloze Mode View -->
+        <div id="cloze-view" class="mode-view">
+          <p id="cloze-sentence" class="cloze-sentence">데이터를 불러오는 중입니다...</p>
+
+          <div id="choices-list" class="choices-list" role="group" aria-label="보기 선택"></div>
+
+          <div id="cloze-feedback" class="feedback-panel hidden">
+            <div id="feedback-status" class="feedback-status"></div>
+            <div class="detail-block">
+              <div class="detail-label">핵심 뜻</div>
+              <p id="cloze-meaning" class="detail-text"></p>
+            </div>
+            <div class="detail-block">
+              <div class="detail-label">뉘앙스</div>
+              <p id="cloze-note" class="detail-text muted"></p>
+            </div>
+            <div id="cloze-source" class="source-tag"></div>
+          </div>
+        </div>
+
+        <!-- Flashcard Mode View -->
+        <div id="flashcard-view" class="mode-view hidden">
+          <div id="flashcard-surface" class="flashcard-surface" tabindex="0" role="button" aria-label="카드 뒤집기">
+            <div class="flashcard-front">
+              <div class="flashcard-kicker">앞면 · 표현 &amp; 예문</div>
+              <h2 id="flash-term" class="flash-term"></h2>
+              <p id="flash-example" class="flash-example"></p>
+            </div>
+
+            <div id="flashcard-back" class="flashcard-back hidden">
+              <div class="flashcard-divider"></div>
+              <div class="flashcard-kicker">뒷면 · 핵심 뜻 &amp; 뉘앙스</div>
+              <p id="flash-meaning" class="flash-meaning"></p>
+              <p id="flash-note" class="flash-note"></p>
+              <div id="flash-source" class="source-tag"></div>
+            </div>
+
+            <div id="flashcard-hint" class="flashcard-hint">탭하거나 Space 키로 뒷면 확인 (숙련도 미변경)</div>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <div class="tts-controls">
+            <button type="button" id="tts-play-btn" class="btn btn-secondary" title="음성 듣기 (R)">
+              <span aria-hidden="true">🔊</span> 듣기 <kbd>R</kbd>
+            </button>
+            <button type="button" id="tts-rate-btn" class="btn btn-ghost" title="재생 속도 전환">
+              1.0x
+            </button>
+          </div>
+
+          <div class="nav-controls">
+            <button type="button" id="action-reveal-btn" class="btn btn-secondary">
+              정답 확인 <kbd>Space</kbd>
+            </button>
+            <button type="button" id="next-btn" class="btn btn-primary">
+              다음 문제 <kbd>Enter</kbd>
+            </button>
+          </div>
+        </div>
+        <div id="tts-notice" class="tts-notice hidden" role="status" aria-live="polite"></div>
+      </article>
+    </main>
+
+    <footer class="app-footer">
+      <div class="shortcut-guide">
+        <span><kbd>1</kbd>~<kbd>3</kbd> 보기 선택</span>
+        <span><kbd>Space</kbd> 정답확인/뒤집기</span>
+        <span><kbd>R</kbd> 다시 듣기</span>
+        <span><kbd>Enter</kbd> 다음 문제</span>
+      </div>
+      <div id="last-studied-meta" class="last-studied-meta"></div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
