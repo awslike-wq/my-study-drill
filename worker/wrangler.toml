@@ -1,0 +1,6 @@
+name = "my-study-drill-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# 비밀값(NOTION_TOKEN, NOTION_DATABASE_ID)은 절대 이 파일에 적지 말고
+# npx.cmd wrangler secret put 명령으로 Cloudflare 서버 금고에만 등록합니다.

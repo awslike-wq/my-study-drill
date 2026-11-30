@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  // 4단계 Cloudflare Worker 연동 시 아래 주소만 채워 넣습니다. (비어 있으면 로컬 seed.json + LocalStorage 단독 모드)
-  const API_BASE_URL = '';
+  // 4단계 Cloudflare Worker 연동 주소 (장애 시 seed.json 로컬 자동 폴백)
+  const API_BASE_URL = 'https://my-study-drill-api.awslike.workers.dev';
 
   const STORAGE_KEY_MASTERY = 'my-study-drill:mastery:v1';
   const STORAGE_KEY_TTS_RATE = 'my-study-drill:tts-rate:v1';
